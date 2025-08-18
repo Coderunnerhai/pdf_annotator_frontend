@@ -34,7 +34,7 @@ function Home() {
       </div>
 
       <div className="mt-10">
-        <Addemployee />
+        <AddEmployee />
       </div>
     </div>
   );
