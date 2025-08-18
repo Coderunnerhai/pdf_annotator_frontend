@@ -3,7 +3,7 @@ import base from '../api/base';
 import '../App.css';
 
 import Employee from './Employee';
-import Addemployee from './Addemployee';
+import AddEmployee from './AddEmployee';
 
 function Home() {
   const [employees, setEmployees] = useState([]);
